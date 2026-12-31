@@ -5,12 +5,12 @@ import java.util.UUID;
 public class QRCode {
     private UUID id;
     private String URL;
-    private  byte imagem;
+    private  byte[] imagem;
 
     public QRCode() {
     }
 
-    public QRCode(UUID id, String URL, byte imagem) {
+    public QRCode(UUID id, String URL, byte[] imagem) {
         this.id = id;
         this.URL = URL;
         this.imagem = imagem;
@@ -32,11 +32,11 @@ public class QRCode {
         this.URL = URL;
     }
 
-    public byte getImagem() {
+    public byte[] getImagem() {
         return imagem;
     }
 
-    public void setImagem(byte imagem) {
+    public void setImagem(byte[] imagem) {
         this.imagem = imagem;
     }
 }
