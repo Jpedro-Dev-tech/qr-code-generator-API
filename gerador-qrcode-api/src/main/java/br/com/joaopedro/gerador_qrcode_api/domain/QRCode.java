@@ -1,7 +1,10 @@
 package br.com.joaopedro.gerador_qrcode_api.domain;
 
+import jakarta.persistence.Entity;
+
 import java.util.UUID;
 
+@Entity
 public class QRCode {
     private UUID id;
     private String URL;

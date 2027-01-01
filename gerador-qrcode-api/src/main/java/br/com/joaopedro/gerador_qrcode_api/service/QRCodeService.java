@@ -15,13 +15,13 @@ import java.util.UUID;
 
 @Service
 public class QRCodeService {
-    private QRCodeRepository qrCodeRepository;
+    private final QRCodeRepository qrCodeRepository;
 
     public QRCodeService(QRCodeRepository qrCodeRepository) {
         this.qrCodeRepository = qrCodeRepository;
     }
 
-    public byte[] gerarQRCode(String url) {
+    public QRCode gerarQRCode(String url) {
         if (url == null || url.isBlank()) {
             System.out.println("Erro ao gerar QR code: conteúdo inválido!");
             return null;
@@ -40,7 +40,7 @@ public class QRCodeService {
             qrCodeRepository.save(qrCode);
 
             System.out.println("QR code gerado com sucesso!");
-            return stream.toByteArray();
+            return qrCodeRepository.save(qrCode);
         } catch (WriterException | IOException e) {
             System.out.println("Erro ao gerar QR code: " + e.getMessage());
             return null;
