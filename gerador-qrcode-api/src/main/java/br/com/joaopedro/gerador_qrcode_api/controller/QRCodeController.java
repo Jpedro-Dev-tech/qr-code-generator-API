@@ -1,7 +1,6 @@
 package br.com.joaopedro.gerador_qrcode_api.controller;
 
 import br.com.joaopedro.gerador_qrcode_api.domain.QRCode;
-import br.com.joaopedro.gerador_qrcode_api.dto.response.QRCodeDto;
 import br.com.joaopedro.gerador_qrcode_api.service.QRCodeService;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
