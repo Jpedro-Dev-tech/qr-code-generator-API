@@ -6,7 +6,6 @@ import org.springframework.stereotype.Repository;
 import java.util.Optional;
 import java.util.UUID;
 
-@Repository
 public interface QRCodeRepository  {
         public Optional<QRCode> findById(UUID id);
         public boolean deleteById(UUID id);
